@@ -1,0 +1,219 @@
+window.blurred-welcome-window {
+    background-color: transparent;
+}
+
+.welcome-root-box {
+    padding: 36px 58px 34px 58px;
+}
+
+button.welcome-win-btn {
+    min-height: 30px;
+    min-width: 30px;
+    padding: 0;
+    border: 2px solid transparent;
+    border-radius: 999px;
+    background-color: #3a4152;
+    background-image:
+        linear-gradient(145deg, #4e586e 0%, #313847 100%),
+        linear-gradient(145deg, rgba(135, 150, 178, 0.55) 0%, rgba(28, 33, 44, 0.85) 100%);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.22),
+        2px 3px 6px rgba(12, 15, 22, 0.45);
+    transition: all 140ms ease;
+}
+
+button.welcome-win-btn:hover {
+    background-image:
+        linear-gradient(145deg, #566178 0%, #3a4254 100%),
+        linear-gradient(145deg, @accent_start 0%, @accent_mid 55%, @accent_end 100%);
+    box-shadow: 0 0 12px alpha(@accent_mid, 0.45);
+}
+
+.welcome-win-ctrl > button.welcome-win-btn:first-child image { color: #f0a52a; }
+.welcome-win-ctrl > button.welcome-win-btn:last-child image { color: #ff5f56; }
+
+window.theme-light button.welcome-win-btn {
+    background-color: #eef1f7;
+    background-image:
+        linear-gradient(145deg, #ffffff 0%, #e4e8f0 100%),
+        linear-gradient(145deg, rgba(160, 172, 194, 0.70) 0%, rgba(110, 122, 146, 0.85) 100%);
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.85),
+        2px 3px 6px rgba(24, 28, 36, 0.14);
+}
+
+.welcome-brand-badge {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    color: @accent_mid;
+}
+
+.welcome-step-meta {
+    font-size: 12px;
+    font-weight: 600;
+    color: rgba(242, 245, 252, 0.65);
+    margin-right: 6px;
+}
+
+.welcome-heading {
+    font-size: 22px;
+    font-weight: 800;
+    color: #F4F7FC;
+}
+
+.welcome-lead {
+    font-size: 13px;
+    color: rgba(242, 245, 252, 0.78);
+    margin-bottom: 4px;
+}
+
+.welcome-card-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #F4F7FC;
+}
+
+.welcome-card-sub {
+    font-size: 12px;
+    color: rgba(242, 245, 252, 0.70);
+}
+
+.welcome-accent-note {
+    font-size: 12px;
+    font-weight: 600;
+    color: @accent_mid;
+    margin-top: 4px;
+}
+
+.welcome-keycap {
+    font-size: 12px;
+    font-weight: 700;
+    color: @accent_mid;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 8px;
+    padding: 4px 10px;
+}
+
+button.welcome-close-btn {
+    min-width: 30px;
+    min-height: 30px;
+    padding: 4px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #F4F7FC;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+button.welcome-close-btn:hover {
+    background-color: rgba(235, 87, 87, 0.85);
+}
+
+button.welcome-pill-btn,
+button.welcome-nav-btn,
+button.welcome-preset-btn {
+    border-radius: 999px;
+    padding: 8px 18px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #F4F7FC;
+    border: 2px solid transparent;
+    background-color: #3a4152;
+    background-image:
+        linear-gradient(145deg, #4e586e 0%, #313847 100%),
+        linear-gradient(145deg, rgba(135, 150, 178, 0.55) 0%, rgba(28, 33, 44, 0.85) 100%);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.22),
+        2px 3px 6px rgba(12, 15, 22, 0.45);
+    transition: all 140ms ease;
+}
+
+button.welcome-preset-btn {
+    border-radius: 14px;
+    padding: 12px 16px;
+}
+
+button.welcome-pill-btn:hover,
+button.welcome-nav-btn:hover,
+button.welcome-preset-btn:hover {
+    background-image:
+        linear-gradient(145deg, #566178 0%, #3a4254 100%),
+        linear-gradient(145deg, @accent_start 0%, @accent_mid 55%, @accent_end 100%);
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.28),
+        0 0 12px alpha(@accent_mid, 0.40);
+}
+
+button.welcome-primary-btn {
+    border-radius: 999px;
+    padding: 8px 22px;
+    font-size: 13px;
+    font-weight: 800;
+    color: #ffffff;
+    border: 2px solid transparent;
+    background-image:
+        linear-gradient(135deg, @accent_start 0%, @accent_mid 55%, @accent_end 100%),
+        linear-gradient(135deg, rgba(255, 255, 255, 0.45) 0%, @accent_end 100%);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.35),
+        0 3px 10px alpha(@accent_mid, 0.45);
+    transition: all 140ms ease;
+}
+
+button.welcome-primary-btn:hover {
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.45),
+        0 0 16px alpha(@accent_mid, 0.65);
+}
+
+.welcome-step-dot {
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.22);
+}
+
+.welcome-step-dot.active {
+    background-image: linear-gradient(90deg, @accent_start 0%, @accent_mid 100%);
+}
+
+window.theme-light .welcome-heading,
+window.theme-light .welcome-card-title,
+window.theme-light button.welcome-close-btn,
+window.theme-light button.welcome-pill-btn,
+window.theme-light button.welcome-nav-btn,
+window.theme-light button.welcome-preset-btn {
+    color: #181C24;
+}
+
+window.theme-light .welcome-lead,
+window.theme-light .welcome-card-sub,
+window.theme-light .welcome-step-meta {
+    color: rgba(24, 28, 36, 0.72);
+}
+
+window.theme-light button.welcome-pill-btn,
+window.theme-light button.welcome-nav-btn,
+window.theme-light button.welcome-preset-btn {
+    background-color: #eef1f7;
+    background-image:
+        linear-gradient(145deg, #ffffff 0%, #e4e8f0 100%),
+        linear-gradient(145deg, rgba(160, 172, 194, 0.70) 0%, rgba(110, 122, 146, 0.85) 100%);
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.85),
+        2px 3px 6px rgba(24, 28, 36, 0.14);
+}
+
+.welcome-hero-title {
+    font-size: 26px;
+    font-weight: 800;
+    color: #F4F7FC;
+}
+window.theme-light .welcome-hero-title {
+    color: #181C24;
+}

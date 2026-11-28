@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Blurred Welcome
+Comment=Onboarding & Setup Guide for Blurred Desktop Suite
+Exec=blurred_welcome
+Icon=/usr/local/share/icons/hicolor/scalable/apps/blurred_welcome.svg
+Categories=System;Settings;
+Terminal=false
