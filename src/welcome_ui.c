@@ -198,7 +198,7 @@ static void on_draw_desktop_blueprint(GtkDrawingArea *area, cairo_t *cr, int wid
     double mid_w = 128.0, mid_x = mx + (mw - mid_w) / 2.0;
     double right_w = 158.0, right_x = mx + mw - 18.0 - right_w;
 
-    double caps[3][2] = {{left_x, left_w}, {mid_x, mid_w}, {right_x, right_w}};
+    const double caps[3][2] = {{left_x, left_w}, {mid_x, mid_w}, {right_x, right_w}};
     for (int i = 0; i < 3; i++)
     {
         draw_round_box(cr, caps[i][0], bar_y, caps[i][1], cap_h, 11.0);
