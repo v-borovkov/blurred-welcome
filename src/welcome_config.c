@@ -60,9 +60,13 @@ void welcome_apply_theme_preset(gboolean is_light,
     g_key_file_free(kf);
     g_free(path);
 
-    g_autoptr(GSettings) iface = g_settings_new("org.gnome.desktop.interface");
-    if (iface)
+    GSettingsSchemaSource *src = g_settings_schema_source_get_default();
+    GSettingsSchema *schema = src ? g_settings_schema_source_lookup(src, "org.gnome.desktop.interface", TRUE) : NULL;
+    if (schema)
     {
-        g_settings_set_string(iface, "color-scheme", is_light ? "prefer-light" : "prefer-dark");
+        g_autoptr(GSettings) iface = g_settings_new_full(schema, NULL, NULL);
+        if (iface)
+            g_settings_set_string(iface, "color-scheme", is_light ? "prefer-light" : "prefer-dark");
+        g_settings_schema_unref(schema);
     }
 }
